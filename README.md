@@ -99,16 +99,17 @@ foreach (var input in inputs)
     var output = nn.Predict(input);
     Console.WriteLine($"{input[0]} XOR {input[1]} => {output[0]:F3}");
 }
+```
 
--- ✅ Sample Output
+## ✅ Sample Output
 0 XOR 0 => 0.01
 0 XOR 1 => 0.98
 1 XOR 0 => 0.97
 1 XOR 1 => 0.05
 
--- 🔧 Interfaces Overview
+## 🔧 Interfaces Overview
 Activations
-
+```csharp
 public interface IActivationFunction
 {
     double Activate(double x);
@@ -129,14 +130,14 @@ public interface INeuralNetwork
     double[] Predict(double[] input);
     void Train(double[] input, double[] target, double learningRate);
 }
-
+```
 ## 🧱 Implementation Summary
 Sigmoid Activation
-
+$$
 Activate(x) = 1 / (1 + e^(-x))
 
 Derivative(x) = σ(x) * (1 - σ(x))
-
+##
 DenseLayer
 
 Stores weights, biases
@@ -177,5 +178,6 @@ Save/load trained weights to file
 Add CLI or web front-end
 
 ## 📜 License
-This project is intended for educational/demo purposes.
-Feel free to extend and adapt it as needed.
+
+This project is licensed under the [MIT License](./LICENSE).  
+It is provided for educational and demonstration purposes, but you are free to use, modify, and distribute it in accordance with the terms of the license.
