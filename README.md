@@ -179,5 +179,5 @@ Add CLI or web front-end
 
 ## 📜 License
 
-This project is licensed under the [MIT License](./LICENSE).  
+This project is licensed under the [MIT License].  
 It is provided for educational and demonstration purposes, but you are free to use, modify, and distribute it in accordance with the terms of the license.
